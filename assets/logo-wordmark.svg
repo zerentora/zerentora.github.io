@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 56" width="360" height="56" role="img" aria-label="Zeréntora Lab">
+  <g fill="#1B2238">
+    <text x="0" y="38" font-family="Fraunces, 'Source Serif 4', Georgia, serif" font-size="34" font-weight="600" letter-spacing="-0.02em">Zer</text>
+    <text x="53" y="38" font-family="Fraunces, 'Source Serif 4', Georgia, serif" font-size="34" font-weight="600" letter-spacing="-0.02em">e</text>
+    <path d="M62 11 L71 4 L73 7 L65 13 Z" fill="#E4572E"/>
+    <text x="72" y="38" font-family="Fraunces, 'Source Serif 4', Georgia, serif" font-size="34" font-weight="600" letter-spacing="-0.02em">ntora</text>
+  </g>
+  <rect x="206" y="14" width="1.5" height="26" fill="#8A8F9C" opacity="0.5"/>
+  <text x="220" y="33" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="500" letter-spacing="0.18em" fill="#5E6472">LAB</text>
+</svg>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: [CONFIGURAR_DOMINIO_CANONICO]/sitemap.xml

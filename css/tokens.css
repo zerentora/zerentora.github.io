@@ -1,0 +1,46 @@
+/* ZERÉNTORA LAB — Design Tokens (Official 8-Color System & Typography) */
+:root {
+  --zl-paper: #F6F2EA;
+  --zl-ink: #1B2238;
+  --zl-vermilion-deco: #E4572E;
+  --zl-vermilion-text: #B8401D;
+  --zl-green-deco: #2F7D6B;
+  --zl-green-text: #256354;
+  --zl-gray-deco: #8A8F9C;
+  --zl-gray-text: #5E6472;
+
+  --zl-surface-elevated: #FCFBF8;
+  --zl-surface-muted: #EDE8DD;
+  --zl-border: rgba(27, 34, 56, 0.14);
+  --zl-border-strong: rgba(27, 34, 56, 0.28);
+
+  --font-serif: "Fraunces", "Source Serif 4", Georgia, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.35rem;
+  --text-2xl: clamp(1.6rem, 2.6vw, 2.25rem);
+  --text-3xl: clamp(2.25rem, 4.4vw, 3.6rem);
+
+  --container-max: 1180px;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --section-py: clamp(3.5rem, 7vw, 6.25rem);
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 18px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-out);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
