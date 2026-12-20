@@ -14,7 +14,7 @@ window.ZL_CONFIG = {
   },
   modules: {
     hero: true, problem: true, approach: true, ecosystem: true,
-    featuredProducts: true, inDevelopment: true, whatIsNot: true,
+    featuredProducts: false, inDevelopment: false, whatIsNot: true,
     freeResources: true, pilotCohort: true, howItWorks: true,
     audience: true, faq: true, contact: true,
     futureNewsletter: false, futureTestimonials: false, futureCommerce: false
