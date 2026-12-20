@@ -21,7 +21,7 @@
 .btn--secondary { background: var(--zl-surface-elevated); color: var(--zl-ink); border-color: var(--zl-border-strong); }
 .btn--ghost { background: transparent; color: var(--zl-green-text); border-color: rgba(37, 99, 84, 0.35); }
 
-.nav-desktop .btn--primary { font-size: var(--text-sm); padding: 0.25rem 0.85rem; }
+.nav-desktop .btn--primary { padding: 0.45rem 0.95rem; }
 
 .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
 .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
