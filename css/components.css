@@ -16,7 +16,7 @@
 
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.8rem 1.35rem; border-radius: var(--radius-sm); font-family: var(--font-sans); font-size: var(--text-sm); font-weight: 600; text-decoration: none; border: 1px solid transparent; cursor: pointer; transition: transform var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast); }
 .btn:hover { transform: translateY(-1px); }
-.btn--primary { background: var(--zl-ink); color: var(--zl-paper); }
+.btn--primary { background: var(--zl-ink); color: var(--zl-paper); !important}
 .btn--vermilion { background: var(--zl-vermilion-text); color: #FFFFFF; }
 .btn--secondary { background: var(--zl-surface-elevated); color: var(--zl-ink); border-color: var(--zl-border-strong); }
 .btn--ghost { background: transparent; color: var(--zl-green-text); border-color: rgba(37, 99, 84, 0.35); }
