@@ -13,9 +13,9 @@ window.ZL_CONFIG = {
     contactFormUrl: "[CONFIGURAR_URL_GOOGLE_FORM_CONTACTO]"
   },
   modules: {
-    hero: true, problem: true, approach: true, ecosystem: true,
+    hero: true, problem: true, approach: false, ecosystem: false,
     featuredProducts: false, inDevelopment: false, whatIsNot: true,
-    freeResources: true, pilotCohort: true, howItWorks: true,
+    freeResources: true, pilotCohort: true, howItWorks: false,
     audience: true, faq: true, contact: true,
     futureNewsletter: false, futureTestimonials: false, futureCommerce: false
   }
