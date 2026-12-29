@@ -17,3 +17,4 @@ h3 { font-size: var(--text-xl); }
 .lead { font-size: var(--text-lg); color: var(--zl-gray-text); max-width: 62ch; }
 .mono { font-family: var(--font-mono); }
 [data-module-enabled="false"] { display: none !important; }
+[hidden] { display: none !important; }
